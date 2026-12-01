@@ -66,3 +66,10 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# inputs
+**/input.txt
+
+# Compiled Advent of Code binaries
+Day1Part1
+Day1Part2
